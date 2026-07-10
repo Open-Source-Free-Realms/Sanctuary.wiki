@@ -27,7 +27,7 @@ Admins and moderators can use the following:
 * Unmute player: `!admin unmute [player]`
     * `player`: Name of the player
 
-### ADMINS COMMANDS ONLY
+### ADMINISTRATOR COMMANDS ONLY
 * Promote To Moderator: `!admin promote [player]`
     * `player`: Name of the player
 
@@ -44,4 +44,4 @@ Admins and moderators can use the following:
 * `!admin demote Kacey Mistclown` -> Demoting user with character name Kacey Mistclown from moderator to player
 
 ### Additional Notes
-There current admin tiers are Player -> Moderator -> Administrator. Players do not have access to admin commands. Moderators cannot perform admin commands on Administrators of the server. Administrators, however, can perform admin commands on moderators.
+There current admin tiers are Player -> Moderator -> Administrator. Players do not have access to admin commands. Moderators cannot perform admin commands on Administrators of the server. Moderators also cannot promote/demote administrators and other mods. Administrators, however, can perform admin commands on moderators.
