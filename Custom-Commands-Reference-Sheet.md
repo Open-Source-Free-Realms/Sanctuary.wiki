@@ -19,7 +19,7 @@ Admins and moderators can use the following:
 
 * Mute Player: `!admin mute [player] [minutes]`
     * `player`: Name of the player
-    * `minutes`: Number of minutes to ban player. This is required. You cannot permanently mute someone.
+    * `minutes`: Number of minutes to mute player. This is required. You cannot permanently mute someone.
 
 * Unban player: `!admin unban [player]`
     * `player`: Name of the player
