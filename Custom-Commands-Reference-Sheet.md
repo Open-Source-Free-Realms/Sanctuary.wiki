@@ -8,26 +8,28 @@ This page will track all the custom commands that currently exist in this reposi
 3. Submit the command like you would send a chat message.
 
 ## Moderation Commands
-**Prefix: `!admin`**
+**Prefix: `!mod`**
 
 Admins and moderators can use the following:
 
-* Command list: `!admin help`
-* Ban Player: `!admin ban [player] [minutes]`
+* Command list: `!help`
+* Ban Player: `!mod ban [player] [minutes]`
     * `player`: Name of the player
     * `minutes`: (Optional) Number of minutes to ban player. Default will be permanent ban.
 
-* Mute Player: `!admin mute [player] [minutes]`
+* Mute Player: `!mod mute [player] [minutes]`
     * `player`: Name of the player
     * `minutes`: Number of minutes to mute player. This is required. You cannot permanently mute someone.
 
-* Unban player: `!admin unban [player]`
+* Unban player: `!mod unban [player]`
     * `player`: Name of the player
 
-* Unmute player: `!admin unmute [player]`
+* Unmute player: `!mod unmute [player]`
     * `player`: Name of the player
 
 ### ADMINISTRATOR COMMANDS ONLY
+**Prefix: `!admin`**
+
 * Promote To Moderator: `!admin promote [player]`
     * `player`: Name of the player
 
@@ -35,11 +37,11 @@ Admins and moderators can use the following:
     * `player`: Name of the player
 
 ### Examples
-* `!admin ban Kacey Mistclown 5` -> Banning user with character name Kacey Mistclown for 5 minutes
-* `!admin ban Kacey Mistclown` -> Banning user with character name Kacey Mistclown permanently
-* `!admin unban Kacey Mistclown` -> Unbanning user with character name Kacey Mistclown
-* `!admin mute Kacey Mistclown 5` -> Muting user with character name Kacey Mistclown for 5 minutes
-* `!admin unmute Kacey Mistclown` -> Unmuting user with character name Kacey Mistclown
+* `!mod ban Kacey Mistclown 5` -> Banning user with character name Kacey Mistclown for 5 minutes
+* `!mod ban Kacey Mistclown` -> Banning user with character name Kacey Mistclown permanently
+* `!mod unban Kacey Mistclown` -> Unbanning user with character name Kacey Mistclown
+* `!mod mute Kacey Mistclown 5` -> Muting user with character name Kacey Mistclown for 5 minutes
+* `!mod unmute Kacey Mistclown` -> Unmuting user with character name Kacey Mistclown
 * `!admin promote Kacey Mistclown` -> Promoting user with character name Kacey Mistclown to moderator
 * `!admin demote Kacey Mistclown` -> Demoting user with character name Kacey Mistclown from moderator to player
 
